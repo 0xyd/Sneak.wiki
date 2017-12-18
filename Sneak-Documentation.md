@@ -18,14 +18,14 @@ Am I right?
 Decides where the exit nodes should be.
 
 **ssl_version: <string>**
-Choose a ssl_version. The default setting is tls_1_2. (TLS 1.3 is still a working draft.)
-tls_1_2: Set curl to use TLS 1.2 
-tls_1_1: Set curl to use TLS 1.1
-tls_1_0: Set curl to use TLS 1.0 
-tls_1  : Set curl to use TLS 1.x
-ssl_1  : Set curl to use SSL 1 (Not Recommend)
-ssl_2  : Set curl to use SSL 2 (Not Recommend)
-ssl_3  : Set curl to use SSL 3 (Not Recommend)
+Choose a ssl_version. The default setting is tls_1_2. (TLS 1.3 is still a working draft.)\n
+tls_1_2: Set curl to use TLS 1.2 \n
+tls_1_1: Set curl to use TLS 1.1 \n
+tls_1_0: Set curl to use TLS 1.0 \n
+tls_1  : Set curl to use TLS 1.x \n
+ssl_1  : Set curl to use SSL 1 (Not Recommend) \n
+ssl_2  : Set curl to use SSL 2 (Not Recommend) \n
+ssl_3  : Set curl to use SSL 3 (Not Recommend) \n
 
 The list of SSL/TLS which are supported by curl are listed [here](https://curl.haxx.se/libcurl/c/CURLOPT_SSLVERSION.html).
 
@@ -56,4 +56,3 @@ About security settings.
 *params*
 
 #### _parse_header(header_line)
-
