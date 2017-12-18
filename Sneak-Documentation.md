@@ -3,7 +3,7 @@
 
 
 *params*
-**socks_port: <int>**
+[**socks_port: <int>**]
 The port for SOCKS proxy.
 
 **control_port: <int>**
