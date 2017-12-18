@@ -1,5 +1,8 @@
 ## class Session(TorSessionMixin)
-### Parameters
+*description*
+
+
+*params*
 **socks_port: <int>**
 The port for SOCKS proxy.
 
@@ -46,8 +49,11 @@ Allow the redirect or not.
 ### Functions
 
 #### _init_cUrl()
+*description*
 Prepare the curl for http operations.
 About security settings.
 
-#### _parse_header()
+*params*
+
+#### _parse_header(header_line)
 
