@@ -1,5 +1,4 @@
 ## class Session(TorSessionMixin)
-
 ### Parameters
 **socks_port: <int>**
 The port for SOCKS proxy.
@@ -40,3 +39,5 @@ The working directory for the tor process.
 
 **cookie_path: <string>**
 The path of cookie file.
+
+**redirect: <bool>**
