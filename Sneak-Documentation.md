@@ -41,3 +41,13 @@ The working directory for the tor process.
 The path of cookie file.
 
 **redirect: <bool>**
+Allow the redirect or not.
+
+### Functions
+
+#### _init_cUrl()
+Prepare the curl for http operations.
+About security settings.
+
+#### _parse_header()
+
