@@ -4,7 +4,7 @@ Sneak is a URL transfer tool based on Tor and Libcurl!!
 
 ## How to use Sneak?
 
-I try our best to make the API as simple as possible. Check the examples [here]() and I'm sure You will like it :)
+I try our best to make the API as simple as possible. Check the examples [here](https://github.com/yudazilian/Sneak/wiki/Examples) and I'm sure You will like it :)
 
 ## How to contribute code?
 
