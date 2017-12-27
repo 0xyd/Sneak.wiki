@@ -19,8 +19,7 @@ It produces a short hash with length 10.
 #### display_msg()
 ***description***  
 Display the processing message of the process.  
-### Proxy  
----
+### class Proxy  
 ***description***  
 Tor's alias is TCP Proxy
 
@@ -68,11 +67,4 @@ End the tor process. Before the Tor relay is killed, display how many bytes our 
 #### list_circuits()
 ***description***  
 List all available circuits.  
-
-***description***  
-Build a customized circuit.  
-
-***params***  
-path: <list>  
-
 
